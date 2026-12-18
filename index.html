@@ -1,0 +1,1292 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DIGIFIVE Kelas Digital</title>
+
+    <!-- CSS UTAMA -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+<!-- =================================================
+     1. HEADER / NAVIGASI
+     EDIT LOGO DAN MENU DI SINI
+================================================= -->
+
+<header class="header" id="header">
+
+    <a href="#beranda" class="brand">
+
+        <!-- LOGO WEBSITE -->
+   
+<img
+    src="assets/images/Logo Kelas.png"
+    alt="Logo DIGIFIVE"
+    class="brand-logo">
+
+
+        <span>DIGIFIVE KELAS DIGITAL</span>
+
+    </a>
+
+    <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Buka menu"
+        aria-expanded="false">
+
+        ☰
+
+    </button>
+
+    <nav class="navbar" id="nav">
+
+        <a href="#beranda">Beranda</a>
+
+        <a href="#kelas">Daftar Kelas</a>
+
+        <a href="#jadwal">Jadwal</a>
+
+        <a href="#mentor">Mentor & FAQ</a>
+
+        <a href="#daftar">Pendaftaran</a>
+
+    </nav>
+
+</header>
+
+
+<main>
+
+
+<!-- =================================================
+     2. BERANDA
+     EDIT JUDUL, DESKRIPSI, DAN FOTO DI SINI
+================================================= -->
+
+<section class="hero purple" id="beranda">
+
+    <div class="hero-content">
+
+        <p class="eyebrow">
+            Belajar, Berkarya, Bertumbuhan
+        </p>
+
+        <h1>
+            UPGRADE SKILL DIGITAL,
+            <br>
+            MULAI DARI SINI
+        </h1>
+
+        <p class="hero-description">
+            Pelatihan online untuk UMKM dan pelajar.
+            Pelajari pemasaran digital, desain konten,
+            fotografi produk, hingga dasar website
+            bersama mentor berpengalaman.
+        </p>
+
+        <a href="#kelas" class="button">
+            Jelajahi Kelas
+        </a>
+
+
+        <!-- STATISTIK BERANDA -->
+
+        <div class="stats">
+
+            <div class="stat-item">
+                <strong>6 Kelas</strong>
+                <span>Program<br>Pilihan</span>
+            </div>
+
+            <div class="stat-item">
+                <strong>3 Mentor</strong>
+                <span>Pendamping<br>Belajar</span>
+            </div>
+
+            <div class="stat-item">
+                <strong>Online</strong>
+                <span>Belajar<br>Fleksibel</span>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOTO BERANDA -->
+
+    <div class="hero-image-wrapper">
+
+        <img
+            src="assets/images/berindi.png"
+            alt="Ilustrasi Belajar Digital"
+            class="hero-image">
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================================
+     3. DAFTAR KELAS
+     TAMBAH / UBAH KARTU KELAS LANGSUNG DI HTML
+================================================= -->
+
+<section class="section purple" id="kelas">
+
+    <div class="container">
+
+        <p class="eyebrow">
+            Temukan Programmu
+        </p>
+
+        <h2>KELAS PELATIHAN</h2>
+
+        <p class="section-description">
+            Pilih kelas sesuai kebutuhan dan tingkat kemampuanmu.
+            Setiap kelas memiliki jadwal, biaya, dan kuota yang berbeda.
+        </p>
+
+
+        <!-- FILTER KELAS -->
+
+        <div class="filter-container" id="filters">
+
+            <button
+                type="button"
+                class="filter-btn active"
+                data-level="Semua">
+
+                Semua
+
+            </button>
+
+            <button
+                type="button"
+                class="filter-btn"
+                data-level="Pemula">
+
+                Pemula
+
+            </button>
+
+            <button
+                type="button"
+                class="filter-btn"
+                data-level="Menengah">
+
+                Menengah
+
+            </button>
+
+            <button
+                type="button"
+                class="filter-btn"
+                data-level="Lanjutan">
+
+                Lanjutan
+
+            </button>
+
+        </div>
+
+
+        <!-- DAFTAR KARTU KELAS -->
+
+        <div class="course-grid" id="courseCards">
+
+
+            <!-- KELAS 1 -->
+
+            <article
+                class="course-card"
+                data-level="Pemula"
+                data-price="150000"
+                data-capacity="30"
+                data-filled="24">
+
+                <div class="course-top">
+
+                    <span>Sabtu 09.00 - 11.00</span>
+
+                    <img
+                        src="assets/images/Pemasaran.png"
+                        alt="Ikon Pemasaran"
+                        class="course-icon">
+
+                </div>
+
+                <h3>Dasar Pemasaran Digital</h3>
+
+                <p class="course-level">Pemula</p>
+
+                <p class="course-price">
+                    Rp150.000 <small>/ Peserta</small>
+                </p>
+
+                <div class="course-bottom">
+
+                    <span class="course-status">
+                        Hampir Penuh
+                    </span>
+
+                </div>
+
+            </article>
+
+
+            <!-- KELAS 2 -->
+
+            <article
+                class="course-card"
+                data-level="Pemula"
+                data-price="125000"
+                data-capacity="25"
+                data-filled="10">
+
+                <div class="course-top">
+
+                    <span>Minggu 13.00 - 15.00</span>
+
+                    <img
+                        src="assets/images/Desain.png"
+                        alt="Ikon Desain"
+                        class="course-icon">
+
+                </div>
+
+                <h3>Desain Konten dengan Canva</h3>
+
+                <p class="course-level">Pemula</p>
+
+                <p class="course-price">
+                    Rp125.000 <small>/ Peserta</small>
+                </p>
+
+                <div class="course-bottom">
+
+                    <span class="course-status">
+                        Tersedia
+                    </span>
+
+                </div>
+
+            </article>
+
+
+            <!-- KELAS 3 -->
+
+            <article
+                class="course-card"
+                data-level="Pemula"
+                data-price="300000"
+                data-capacity="20"
+                data-filled="19">
+
+                <div class="course-top">
+
+                    <span>Sabtu 13.00 - 15.00</span>
+
+                    <img
+                        src="assets/images/Website.png"
+                        alt="Ikon Website"
+                        class="course-icon">
+
+                </div>
+
+                <h3>Dasar Website untuk UMKM</h3>
+
+                <p class="course-level">Pemula</p>
+
+                <p class="course-price">
+                    Rp300.000 <small>/ Peserta</small>
+                </p>
+
+                <div class="course-bottom">
+
+                    <span class="course-status">
+                        Hampir Penuh
+                    </span>
+
+                </div>
+
+            </article>
+
+
+            <!-- KELAS 4 -->
+
+            <article
+                class="course-card"
+                data-level="Menengah"
+                data-price="175000"
+                data-capacity="20"
+                data-filled="5">
+
+                <div class="course-top">
+
+                    <span>Minggu 09.00 - 11.00</span>
+
+                    <img
+                        src="assets/images/fotografi.png"
+                        alt="Ikon Fotografi"
+                        class="course-icon">
+
+                </div>
+
+                <h3>Fotografi Produk dengan Ponsel</h3>
+
+                <p class="course-level">Menengah</p>
+
+                <p class="course-price">
+                    Rp175.000 <small>/ Peserta</small>
+                </p>
+
+                <div class="course-bottom">
+
+                    <span class="course-status">
+                        Tersedia
+                    </span>
+
+                </div>
+
+            </article>
+
+
+            <!-- KELAS 5 -->
+
+            <article
+                class="course-card"
+                data-level="Menengah"
+                data-price="250000"
+                data-capacity="25"
+                data-filled="12">
+
+                <div class="course-top">
+
+                    <span>Rabu 19.00 - 21.00</span>
+
+                    <img
+                        src="assets/images/Toko Online.png"
+                        alt="Ikon Toko Online"
+                        class="course-icon">
+
+                </div>
+
+                <h3>Manajemen Toko Online</h3>
+
+                <p class="course-level">Menengah</p>
+
+                <p class="course-price">
+                    Rp250.000 <small>/ Peserta</small>
+                </p>
+
+                <div class="course-bottom">
+
+                    <span class="course-status">
+                        Tersedia
+                    </span>
+
+                </div>
+
+            </article>
+
+
+            <!-- KELAS 6 -->
+
+            <article
+                class="course-card"
+                data-level="Lanjutan"
+                data-price="275000"
+                data-capacity="15"
+                data-filled="15">
+
+                <div class="course-top">
+
+                    <span>Jumat 19.00 - 21.00</span>
+
+                    <img
+                        src="assets/images/Analisis data.png"
+                        alt="Ikon Analisis Data"
+                        class="course-icon">
+
+                </div>
+
+                <h3>Analisis Data Penjualan Sederhana</h3>
+
+                <p class="course-level">Lanjutan</p>
+
+                <p class="course-price">
+                    Rp275.000 <small>/ Peserta</small>
+                </p>
+
+                <div class="course-bottom">
+
+                    <span class="course-status">
+                        Penuh
+                    </span>
+
+                </div>
+
+            </article>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================================
+     4. JADWAL KELAS
+     EDIT DATA TABEL LANGSUNG DI HTML
+================================================= -->
+
+<section class="section purple" id="jadwal">
+
+    <div class="container">
+
+        <p class="eyebrow">
+            Rencanakan Waktumu
+        </p>
+
+        <h2 class="normal">
+            Jadwal Kelas
+        </h2>
+
+        <p class="section-description">
+            Lihat jadwal pelatihan, biaya per peserta,
+            dan ketersediaan tempat untuk setiap kelas.
+        </p>
+
+
+        <div class="table-box">
+
+            <div class="table-scroll">
+
+                <table class="schedule-table">
+
+                    <colgroup>
+                        <col style="width:33%">
+                        <col style="width:20%">
+                        <col style="width:12%">
+                        <col style="width:19%">
+                        <col style="width:16%">
+                    </colgroup>
+
+                    <thead>
+
+                        <tr>
+                            <th>Nama Kelas</th>
+                            <th>Jadwal</th>
+                            <th>Pertemuan</th>
+                            <th>Harga / Peserta</th>
+                            <th>Sisa Kuota</th>
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="scheduleRows">
+
+                        <tr data-price="150000"
+                            data-capacity="30"
+                            data-filled="24">
+
+                            <td>
+                                Dasar Pemasaran Digital
+                                <span class="level-note">Pemula</span>
+                            </td>
+
+                            <td>Sabtu 09.00–11.00</td>
+                            <td>4</td>
+                            <td>Rp150.000</td>
+                            <td class="seat-value">6 / 30</td>
+
+                        </tr>
+
+
+                        <tr data-price="125000"
+                            data-capacity="25"
+                            data-filled="10">
+
+                            <td>
+                                Desain Konten dengan Canva
+                                <span class="level-note">Pemula</span>
+                            </td>
+
+                            <td>Minggu 13.00–15.00</td>
+                            <td>3</td>
+                            <td>Rp125.000</td>
+                            <td class="seat-value">15 / 25</td>
+
+                        </tr>
+
+
+                        <tr data-price="300000"
+                            data-capacity="20"
+                            data-filled="19">
+
+                            <td>
+                                Dasar Website untuk UMKM
+                                <span class="level-note">Pemula</span>
+                            </td>
+
+                            <td>Sabtu 13.00–15.00</td>
+                            <td>6</td>
+                            <td>Rp300.000</td>
+                            <td class="seat-value">1 / 20</td>
+
+                        </tr>
+
+
+                        <tr data-price="175000"
+                            data-capacity="20"
+                            data-filled="5">
+
+                            <td>
+                                Fotografi Produk dengan Ponsel
+                                <span class="level-note">Menengah</span>
+                            </td>
+
+                            <td>Minggu 09.00–11.00</td>
+                            <td>3</td>
+                            <td>Rp175.000</td>
+                            <td class="seat-value">15 / 20</td>
+
+                        </tr>
+
+
+                        <tr data-price="250000"
+                            data-capacity="25"
+                            data-filled="12">
+
+                            <td>
+                                Manajemen Toko Online
+                                <span class="level-note">Menengah</span>
+                            </td>
+
+                            <td>Rabu 19.00–21.00</td>
+                            <td>5</td>
+                            <td>Rp250.000</td>
+                            <td class="seat-value">13 / 25</td>
+
+                        </tr>
+
+
+                        <tr data-price="275000"
+                            data-capacity="15"
+                            data-filled="15">
+
+                            <td>
+                                Analisis Data Penjualan Sederhana
+                                <span class="level-note">Lanjutan</span>
+                            </td>
+
+                            <td>Jumat 19.00–21.00</td>
+                            <td>4</td>
+                            <td>Rp275.000</td>
+                            <td class="seat-value">0 / 15</td>
+
+                        </tr>
+
+                    </tbody>
+
+
+                    <tfoot>
+
+                        <tr class="total-row">
+
+                            <td colspan="4">
+                                Total sisa kuota seluruh kelas
+                            </td>
+
+                            <td id="totalSeats">50</td>
+
+                        </tr>
+
+                    </tfoot>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================================
+     5. KALKULATOR PENDAFTARAN
+     EDIT PILIHAN KELAS DAN GELOMBANG DI HTML
+================================================= -->
+
+<section class="section purple" id="kalkulator">
+
+    <div class="container">
+
+        <p class="eyebrow">
+            Hitung Biaya dengan Mudah
+        </p>
+
+        <h2 class="normal">
+            Kalkulator Pendaftaran
+        </h2>
+
+        <p class="section-description">
+            Diskon gelombang dan diskon rombongan
+            dijumlahkan dalam persen, kemudian
+            diterapkan satu kali pada total biaya.
+        </p>
+
+
+        <div class="calc-box">
+
+
+            <!-- FORM INPUT KALKULATOR -->
+
+            <div class="calc-form">
+
+                <label for="calcClass">
+                    Pilih kelas
+                </label>
+
+                <select id="calcClass">
+
+                    <option value="0">Dasar Pemasaran Digital</option>
+                    <option value="1">Desain Konten dengan Canva</option>
+                    <option value="2">Dasar Website untuk UMKM</option>
+                    <option value="3">Fotografi Produk dengan Ponsel</option>
+                    <option value="4">Manajemen Toko Online</option>
+                    <option value="5">Analisis Data Penjualan Sederhana</option>
+
+                </select>
+
+
+                <label for="calcQty">
+                    Jumlah peserta
+                </label>
+
+                <input
+                    type="number"
+                    id="calcQty"
+                    min="1"
+                    value="1">
+
+
+                <label for="calcWave">
+                    Gelombang pendaftaran
+                </label>
+
+                <select id="calcWave">
+
+                    <option value="0">
+                        Gelombang 1 (15% diskon)
+                    </option>
+
+                    <option value="1">
+                        Gelombang 2 (10% diskon)
+                    </option>
+
+                    <option value="2">
+                        Gelombang 3 (0% diskon)
+                    </option>
+
+                </select>
+
+
+                <p id="availabilityText" class="note">
+                    Sisa kuota kelas ini: 6 peserta.
+                    Maksimal pendaftaran mengikuti sisa kuota.
+                </p>
+
+            </div>
+
+
+
+            <!-- RINGKASAN BIAYA -->
+
+            <div class="summary">
+
+                <div>
+                    <span>Harga per peserta</span>
+                    <strong id="unitPrice">Rp150.000</strong>
+                </div>
+
+                <div>
+                    <span>Subtotal</span>
+                    <strong id="subtotal">Rp150.000</strong>
+                </div>
+
+                <div>
+                    <span>Diskon gelombang</span>
+                    <strong id="waveDiscount">15%</strong>
+                </div>
+
+                <div>
+                    <span>Diskon rombongan</span>
+                    <strong id="groupDiscount">0%</strong>
+                </div>
+
+                <div>
+                    <span>Diskon total</span>
+                    <strong id="totalDiscount">15%</strong>
+                </div>
+
+                <div class="summary-total">
+
+                    <span>Total pembayaran</span>
+
+                    <strong id="grandTotal">
+                        Rp127.500
+                    </strong>
+
+                </div>
+
+                <p class="discount-note">
+                    Diskon rombongan: 10% untuk minimal
+                    5 peserta, 5% untuk minimal 3 peserta.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================================
+     6. FORMULIR PENDAFTARAN
+================================================= -->
+
+<section class="section purple" id="daftar">
+
+    <div class="container">
+
+        <p class="eyebrow">
+            Amankan Tempatmu
+        </p>
+
+        <h2 class="normal">
+            Formulir Pendaftaran
+        </h2>
+
+        <p class="section-description">
+            Lengkapi data berikut untuk mendaftar
+            pelatihan Kelas Digital Bisnis.
+        </p>
+
+
+        <form id="registrationForm" class="form-box">
+
+
+            <div class="form-grid">
+
+
+                <div class="form-group">
+
+                    <label for="fullName">
+                        Nama lengkap
+                    </label>
+
+                    <input
+                        type="text"
+                        id="fullName"
+                        name="nama"
+                        placeholder="Masukkan nama lengkap"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="email">
+                        Email
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="nama@email.com"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="phone">
+                        Nomor telepon
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="telepon"
+                        pattern="[0-9+() -]{8,18}"
+                        placeholder="08xxxxxxxx"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="regClass">
+                        Pilih kelas
+                    </label>
+
+                    <select id="regClass" name="kelas" required>
+
+                        <option value="0">Dasar Pemasaran Digital</option>
+                        <option value="1">Desain Konten dengan Canva</option>
+                        <option value="2">Dasar Website untuk UMKM</option>
+                        <option value="3">Fotografi Produk dengan Ponsel</option>
+                        <option value="4">Manajemen Toko Online</option>
+                        <option value="5">Analisis Data Penjualan Sederhana</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="regQty">
+                        Jumlah peserta
+                    </label>
+
+                    <input
+                        type="number"
+                        id="regQty"
+                        name="peserta"
+                        min="1"
+                        value="1"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="regWave">
+                        Gelombang
+                    </label>
+
+                    <select id="regWave" name="gelombang" required>
+
+                        <option value="0">
+                            Gelombang 1 (15% diskon)
+                        </option>
+
+                        <option value="1">
+                            Gelombang 2 (10% diskon)
+                        </option>
+
+                        <option value="2">
+                            Gelombang 3 (0% diskon)
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- METODE PEMBAYARAN -->
+
+            <fieldset class="payment-group">
+
+                <legend>
+                    Metode pembayaran (wajib dipilih)
+                </legend>
+
+                <label>
+                    <input
+                        type="radio"
+                        name="payment"
+                        value="Transfer Bank"
+                        required>
+
+                    Transfer Bank
+                </label>
+
+
+                <label>
+                    <input
+                        type="radio"
+                        name="payment"
+                        value="E-Wallet">
+
+                    E-Wallet
+                </label>
+
+
+                <label>
+                    <input
+                        type="radio"
+                        name="payment"
+                        value="QRIS">
+
+                    QRIS
+                </label>
+
+            </fieldset>
+
+
+
+            <!-- PERSETUJUAN -->
+
+            <label class="agree">
+
+                <input
+                    type="checkbox"
+                    id="agree"
+                    required>
+
+                <span>
+                    Saya menyatakan bahwa data yang diisi
+                    sudah benar dan menyetujui ketentuan pendaftaran.
+                </span>
+
+            </label>
+
+
+
+            <button class="button submit" type="submit">
+                Kirim Pendaftaran
+            </button>
+
+
+            <p
+                id="successMessage"
+                class="message"
+                role="status">
+            </p>
+
+
+        </form>
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================================
+     7. PROFIL MENTOR
+     GANTI FOTO, NAMA, DAN KEAHLIAN DI SINI
+================================================= -->
+
+<section class="section purple" id="mentor">
+
+    <div class="container">
+
+        <p class="eyebrow">
+            Belajar Bersama Praktisi
+        </p>
+
+        <h2>MENTOR KAMI</h2>
+
+        <p class="section-description">
+            Kenali mentor yang akan mendampingi proses belajarmu.
+            Nama dan profil mentor merupakan data fiktif
+            sesuai instruksi tugas.
+        </p>
+
+
+        <div class="mentor-grid">
+
+
+            <!-- MENTOR 1 -->
+
+            <article class="mentor-card">
+
+                <img
+                    src="assets/images/Profilbaru.png"
+                    alt="Dewi Anggraini"
+                    class="mentor-photo">
+
+                <h3>Dewi Anggraini, M.M.</h3>
+
+                <p>Pemasaran Digital</p>
+
+            </article>
+
+
+            <!-- MENTOR 2 -->
+
+            <article class="mentor-card">
+
+                <img
+                    src="assets/images/Profilbaru.png"
+                    alt="Rizky Pratama"
+                    class="mentor-photo">
+
+                <h3>Rizky Pratama, S.Kom.</h3>
+
+                <p>Desain dan Konten Visual</p>
+
+            </article>
+
+
+            <!-- MENTOR 3 -->
+
+            <article class="mentor-card">
+
+                <img
+                    src="assets/images/Profilbaru.png"
+                    alt="Maya Lestari"
+                    class="mentor-photo">
+
+                <h3>Maya Lestari, S.T.</h3>
+
+                <p>Website dan Toko Online</p>
+
+            </article>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================================
+     8. PROGRAM UNGGULAN
+     EDIT JUDUL DAN DESKRIPSI DI HTML
+================================================= -->
+
+<section class="featured">
+
+    <div class="container featured-inner">
+
+        <div>
+
+            <h3>Program Unggulan</h3>
+
+            <h2 id="featureTitle">
+                DASAR PEMASARAN DIGITAL
+            </h2>
+
+            <p id="featureDesc">
+                Kenali strategi pemasaran digital
+                untuk mengembangkan usaha.
+            </p>
+
+        </div>
+
+
+        <div class="carousel">
+
+            <button
+                type="button"
+                id="prevFeature"
+                aria-label="Program sebelumnya">
+
+                ‹
+
+            </button>
+
+            <button
+                type="button"
+                id="nextFeature"
+                aria-label="Program berikutnya">
+
+                ›
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================================
+     9. FAQ
+     EDIT PERTANYAAN DAN JAWABAN DI SINI
+================================================= -->
+
+<section class="section purple" id="faq">
+
+    <div class="container faq-layout">
+
+
+        <div class="faq-content">
+
+            <p class="eyebrow">
+                Pusat Bantuan
+            </p>
+
+            <h2>FREQUENTLY ASKED QUESTIONS</h2>
+
+
+            <div class="faq-list">
+
+
+                <details>
+
+                    <summary>
+                        Apakah pelatihan dilakukan secara online?
+                    </summary>
+
+                    <p>
+                        Ya. Pelatihan dilakukan secara online
+                        sesuai jadwal kelas yang tercantum pada website.
+                    </p>
+
+                </details>
+
+
+                <details>
+
+                    <summary>
+                        Siapa saja yang boleh mengikuti kelas?
+                    </summary>
+
+                    <p>
+                        Pelatihan ditujukan untuk pelaku UMKM
+                        dan pelajar yang ingin meningkatkan
+                        keterampilan digital.
+                    </p>
+
+                </details>
+
+
+                <details>
+
+                    <summary>
+                        Bagaimana cara mengetahui kelas tersedia?
+                    </summary>
+
+                    <p>
+                        Periksa sisa kuota dan status kelas
+                        pada bagian Daftar Kelas atau Jadwal.
+                    </p>
+
+                </details>
+
+
+                <details>
+
+                    <summary>
+                        Apakah tersedia diskon pendaftaran?
+                    </summary>
+
+                    <p>
+                        Ya. Tersedia diskon gelombang
+                        dan diskon rombongan sesuai jumlah peserta.
+                    </p>
+
+                </details>
+
+
+                <details>
+
+                    <summary>
+                        Bagaimana jika kelas yang diinginkan sudah penuh?
+                    </summary>
+
+                    <p>
+                        Kelas dengan kuota habis tidak dapat dipilih.
+                        Silakan memilih kelas lain yang masih tersedia.
+                    </p>
+
+                </details>
+
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ILUSTRASI FAQ -->
+
+        <div class="faq-art">
+
+            <img
+                src="assets/images/FAQ(1).png"
+                alt="Ilustrasi Pusat Bantuan"
+                class="faq-image">
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+</main>
+
+
+
+<!-- =================================================
+     10. FOOTER
+     EDIT INFORMASI FOOTER DI SINI
+================================================= -->
+
+<footer class="footer">
+
+    <div class="footer-left">
+
+        <strong>DIGIFIVE KELAS DIGITAL</strong>
+
+        <span>
+            Pelatihan Online untuk UMKM dan Pelajar
+        </span>
+
+    </div>
+
+
+    <div class="footer-right">
+
+        <span>
+            Belajar keterampilan digital,
+            kembangkan peluang usaha.
+        </span>
+
+        <span>
+            © 2026 DIGIFIVE KELAS BISNIS
+        </span>
+
+    </div>
+
+</footer>
+
+
+
+<!-- =================================================
+     JAVASCRIPT
+================================================= -->
+
+<script src="assets/javascript/script.js"></script>
+
+</body>
+</html>
